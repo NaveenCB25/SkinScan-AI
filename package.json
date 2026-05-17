@@ -1,0 +1,12 @@
+{
+  "name": "skinscan-ai-root",
+  "version": "1.0.0",
+  "description": "Root package for running client and server concurrently",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
